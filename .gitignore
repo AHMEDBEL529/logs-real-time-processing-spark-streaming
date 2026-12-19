@@ -1,0 +1,25 @@
+# SBT / Scala / JVM
+target/
+project/target/
+project/project/
+.bsp/
+.metals/
+.bloop/
+*.class
+*.log
+
+# Spark runtime & generated logs
+checkpoint/
+spark-warehouse/
+data/*.csv
+data/*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
